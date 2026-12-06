@@ -65,8 +65,8 @@ The data contains about 5% missing values in every column (49 missing target val
  
 1. Clone the repository:
 ```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPO.git
-cd YOUR-REPO
+git clone https://github.com/Aditya-905K/Taxi-fare-price-prediction-model.git
+cd Taxi-fare-price-prediction-model
 ```
 2. Install the requirements:
 ```bash
